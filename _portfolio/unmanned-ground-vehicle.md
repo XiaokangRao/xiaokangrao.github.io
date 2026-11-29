@@ -24,12 +24,14 @@ The system consists of four major layers:
 2. **Positioning & Multi-Sensor Fusion** – GNSS-RTK integration, EKF-based state estimation, factor graph optimisation, and robot localisation.
 3. **SLAM & Autonomous Navigation** – ROS 2, environmental perception, mapping, localisation, path planning, and motion control.
 4. **Engineering Applications** – autonomous inspection, mobile surveying, and geospatial data acquisition.
-<p align="center">
+<div align="center">
   <img src="/images/projects/ugv/ugv-test.jpg" alt="ugv-test" width="500">
-</p>
-<p align="center">
+  <div align="center"><em>ugv-test</em></div>
+</div>
+<div align="center">
   <img src="/images/projects/ugv/ugv-vehicle.jpg" alt="ugv-vehicle" width="720">
-</p>
+  <div align="center"><em>ugv-vehicle</em></div>
+</div>
 ## UGV Hardware Development
 
 Development and integration of a multi-sensor unmanned ground vehicle platform.
