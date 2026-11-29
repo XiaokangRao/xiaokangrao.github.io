@@ -29,15 +29,15 @@ The integrated platform provides a unified interface for monitoring assets, sens
 ![Smart Infrastructure Monitoring Platform Architecture](/images/projects/platform/platform_architecture.png)
 <div align="center">
   <img src="/images/projects/platform/platform-overview.png" alt="platform-overview" width="720">
-  <p><em>platform-overview</em></p>
+  <p align="center"><em>platform-overview</em></p>
 </div>
 <div align="center">
   <img src="/images/projects/platform/imu-monitoring.png" alt="imu-monitoring" width="720">
-  <p><em>imu-monitoring</em></p>
+  <p align="center"><em>imu-monitoring</em></p>
 </div>
 <div align="center">
   <img src="/images/projects/platform/imu-analysis.png" alt="imu-analysis" width="720">
-  <p><em>imu-analysis</em></p>
+  <p align="center"><em>imu-analysis</em></p>
 </div>
 
 ### Platform Architecture
