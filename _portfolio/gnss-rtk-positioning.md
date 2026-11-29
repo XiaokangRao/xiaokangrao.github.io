@@ -19,11 +19,11 @@ The system integrates GNSS hardware development, wireless communication, real-ti
 ## Hardware Development
 <div align="center">
   <img src="/images/projects/gnss/gnss-test.jpg" alt="GNSS System Architecture" width="500">
-  <p align="center"><em>GNSS hardware prototype and system architecture</em></p>
+  <div align="center"><em>GNSS hardware prototype and system architecture</em></div>
 </div>
 <div align="center">
   <img src="/images/projects/gnss/gnss-rover.jpg" alt="gnss-rover" width="720">
-  <p align="center"><em>gnss-rover</em></p>
+  <div align="center" align="center"><em>gnss-rover</em></div>
 </div>
 ### GNSS Hardware
 
