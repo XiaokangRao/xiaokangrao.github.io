@@ -22,7 +22,7 @@ The system integrates GNSS hardware development, wireless communication, real-ti
 </p>
 *GNSS hardware prototype integrating a dual-frequency GNSS receiver, ESP32 microcontroller, and 4G communication module.*
 <p align="center">
-  <img src="/images/projects/gnss/gnss-rover.jpg" alt="gnss-rover" width="500">
+  <img src="/images/projects/gnss/gnss-rover.jpg" alt="gnss-rover" width="720">
 </p>
 ### GNSS Hardware
 
