@@ -28,7 +28,7 @@ The system consists of four major layers:
   <img src="/images/projects/ugv/ugv-test.jpg" alt="ugv-test" width="500">
 </p>
 <p align="center">
-  <img src="/images/projects/ugv/ugv-vehicle.jpg" alt="ugv-vehicle" width="500">
+  <img src="/images/projects/ugv/ugv-vehicle.jpg" alt="ugv-vehicle" width="720">
 </p>
 ## UGV Hardware Development
 
