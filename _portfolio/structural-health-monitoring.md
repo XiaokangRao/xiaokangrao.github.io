@@ -9,6 +9,13 @@ collection: portfolio
 Development of an intelligent Structural Health Monitoring (SHM) system for structures, focusing on structural vibration, dynamic behaviour and long-term condition monitoring.
 ![SHM System Architecture](/images/projects/shm/architecture.png)
 
+<p align="center">
+  <img src="/images/projects/shm/shm-test.jpg" alt="shm-test" width="500">
+</p>
+<p align="center">
+  <img src="/images/projects/shm/shm-kit.jpg" alt="shm-kit" width="500">
+</p>
+
 ## Objectives
 
 - Develop a cost-effective and scalable SHM system for high-mast structures.
