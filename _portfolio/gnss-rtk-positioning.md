@@ -17,13 +17,14 @@ An integrated GNSS engineering and research platform for high-precision position
 The system integrates GNSS hardware development, wireless communication, real-time positioning, signal intelligence, dynamic monitoring, and multi-sensor navigation into a unified framework.
 
 ## Hardware Development
-<p align="center">
+<div align="center">
   <img src="/images/projects/gnss/gnss-test.jpg" alt="GNSS System Architecture" width="500">
-</p>
-*GNSS hardware prototype integrating a dual-frequency GNSS receiver, ESP32 microcontroller, and 4G communication module.*
-<p align="center">
+  <p align="center"><em>GNSS hardware prototype and system architecture</em></p>
+</div>
+<div align="center">
   <img src="/images/projects/gnss/gnss-rover.jpg" alt="gnss-rover" width="720">
-</p>
+  <p align="center"><em>gnss-rover</em></p>
+</div>
 ### GNSS Hardware
 
 - High-performance, low-cost dual-frequency GNSS receiver
