@@ -17,7 +17,9 @@ An integrated GNSS engineering and research platform for high-precision position
 The system integrates GNSS hardware development, wireless communication, real-time positioning, signal intelligence, dynamic monitoring, and multi-sensor navigation into a unified framework.
 
 ## Hardware Development
-
+<p align="center">
+  <img src="/images/projects/gnss/gnss-test.jpg" alt="GNSS System Architecture" width="500">
+</p>
 ### GNSS Hardware
 
 - High-performance, low-cost dual-frequency GNSS receiver
