@@ -19,7 +19,7 @@ Multidisciplinary Engineer and Researcher with a PhD in Geodesy and Survey Engin
 Wuhan University, China | 2021–2025
 
 **Joint PhD Research**  
-School of Architecture, Building and Civil Engineering, Loughborough University, United Kingdom | 2024
+Loughborough University, United Kingdom | 2024
 
 **Research Areas:** 
 Geodesy and GNSS | Structural Health Monitoring | Geospatial Engineering | Robotics and Sensor Fusion | Vibration Monitoring | Infrastructure Sensing
