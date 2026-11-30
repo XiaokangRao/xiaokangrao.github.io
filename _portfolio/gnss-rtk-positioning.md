@@ -25,6 +25,10 @@ The system integrates GNSS hardware development, wireless communication, real-ti
   <img src="/images/projects/gnss/gnss-rover.jpg" alt="gnss-rover" width="720">
   <div align="center" align="center"><em>gnss-rover</em></div>
 </div>
+<div align="center">
+  <img src="/images/projects/gnss/GNSS-RTK-process.png" alt="GNSS-RTK-process" width="720">
+  <div align="center" align="center"><em>GNSS-RTK-process</em></div>
+</div>
 ### GNSS Hardware
 
 - High-performance, low-cost dual-frequency GNSS receiver
