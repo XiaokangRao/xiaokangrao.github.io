@@ -35,9 +35,8 @@ Geodesy and GNSS | Structural Health Monitoring | Geospatial Engineering | Robot
 - Exploring AI-based approaches for anomaly detection, structural condition assessment and damage identification to support intelligent early-warning and decision-support systems.
 
 ## PhD in Geodesy and Survey Engineering
-**Wuhan University | 2021–2025 | Wuhan, China**
-
-**Joint PhD Research: School of Architecture, Building and Civil Engineering, Loughborough University | 2024 | United Kingdom** 
+**Wuhan University** | Wuhan, China | 2021–2025  
+**Joint PhD Research Visit, Loughborough University, United Kingdom | 2024**
 
 ### 1. GNSS-Based Dynamic Monitoring and Geodetic Signal Processing
 *Advisor: Prof. Shengxiang Huang, Wuhan University*
