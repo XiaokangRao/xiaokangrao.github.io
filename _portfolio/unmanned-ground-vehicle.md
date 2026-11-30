@@ -14,6 +14,7 @@ The platform integrates GNSS-RTK, IMU, wheel odometry, LiDAR, and depth cameras 
 
 By integrating geodetic positioning technologies with robotics and multi-sensor fusion, this project explores autonomous inspection, mobile surveying, and intelligent geospatial data acquisition.
 
+For further research contributions and academic publications, please visit my [Publications](https://xiaokangrao.github.io/publications/) page.
 ## System Architecture
 
 ![UGV System Architecture](/images/projects/ugv/ugv_architecture.png)
