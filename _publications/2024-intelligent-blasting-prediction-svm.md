@@ -1,7 +1,7 @@
 ---
 title: "Research on Intelligent Prediction of Blasting Vibration Based on Parallel SVM in Big Data Environment"
 collection: publications
-category: conference
+category: conferences
 permalink: /publication/2024-parallel-svm-blasting-prediction
 excerpt: "Intelligent prediction of blasting vibration using parallel Support Vector Machine algorithms in a big data environment."
 date: 2024-11-01
