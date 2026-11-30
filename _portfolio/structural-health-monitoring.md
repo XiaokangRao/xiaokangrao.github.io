@@ -11,11 +11,19 @@ Development of an intelligent Structural Health Monitoring (SHM) system for stru
 
 <div align="center">
   <img src="/images/projects/shm/shm-test.jpg" alt="shm-test" width="500">
-  <div align="center"><em>shm-test</em></div>
+  <div align="center"><em>SHM I developed</em></div>
 </div>
 <div align="center">
   <img src="/images/projects/shm/shm-kit.jpg" alt="shm-kit" width="500">
-  <div align="center"><em>shm-kit</em></div>
+  <div align="center"><em>Four SHM kit testing vs Wired accelorometer</em></div>
+</div>
+<div align="center">
+  <img src="/images/projects/shm/SHMvsACC.png" alt="SHMvsACC" width="720">
+  <div align="center"><em>Results of SHM vs ACC</em></div>
+</div>
+<div align="center">
+  <img src="/images/projects/shm/SHMvsACC_mode_shape.png" alt="SHMvsACC_mode_shape" width="720">
+  <div align="center"><em>Modal identification of SHM vs ACC</em></div>
 </div>
 
 ## Objectives
