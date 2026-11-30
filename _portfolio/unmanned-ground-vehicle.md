@@ -26,23 +26,23 @@ The system consists of four major layers:
 4. **Engineering Applications** – autonomous inspection, mobile surveying, and geospatial data acquisition.
 <div align="center">
   <img src="/images/projects/ugv/ugv-test.jpg" alt="ugv-test" width="500">
-  <div align="center"><em>ugv-test</em></div>
+  <div align="center"><em>GNSS-RTK-Enhanced UGV</em></div>
 </div>
 <div align="center">
   <img src="/images/projects/ugv/ugv-vehicle.jpg" alt="ugv-vehicle" width="720">
-  <div align="center"><em>ugv-vehicle</em></div>
+  <div align="center"><em>UGV-vehicle test</em></div>
 </div>
 <div align="center">
   <img src="/images/projects/ugv/ugv-gnss-trajectory.png" alt="ugv-gnss-trajectory" width="720">
-  <div align="center"><em>ugv-gnss-trajectory</em></div>
+  <div align="center"><em>UGV-gnss-trajectory</em></div>
 </div>
 <div align="center">
   <img src="/images/projects/ugv/ugv_mapping.png" alt="ugv_mapping" width="720">
-  <div align="center"><em>ugv_mapping</em></div>
+  <div align="center"><em>UGV-mapping</em></div>
 </div>
 <div align="center">
   <img src="/images/projects/ugv/ugv-topic.png" alt="ugv-topic" width="720">
-  <div align="center"><em>ugv-topic</em></div>
+  <div align="center"><em>UGV-topics</em></div>
 </div>
 
 ## ROS 2 Topics and Data Architecture
