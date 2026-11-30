@@ -13,6 +13,7 @@ An integrated digital platform for infrastructure monitoring, high-precision geo
 The platform aims to connect structural health monitoring (SHM), GNSS positioning, and autonomous robotic systems within a unified software environment, enabling the acquisition, management, processing, visualisation, and analysis of multi-source engineering data.
 
 Combining web-based technologies, geospatial visualisation, database management, sensor data processing, and engineering analytics, the platform provides a foundation for intelligent infrastructure monitoring, deformation assessment, mobile surveying, and digital engineering applications.
+
 For further research contributions and academic publications, please visit my [Publications](https://xiaokangrao.github.io/publications/) page.
 ## Platform Overview
 
