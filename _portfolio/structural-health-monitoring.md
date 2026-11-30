@@ -25,6 +25,10 @@ Development of an intelligent Structural Health Monitoring (SHM) system for stru
   <img src="/images/projects/shm/SHMvsACC_mode_shape.png" alt="SHMvsACC_mode_shape" width="720">
   <div align="center"><em>Modal identification of SHM vs ACC</em></div>
 </div>
+<div align="center">
+  <img src="/images/projects/shm/SHMvsACC_MAC.png" alt="SHMvsACC_MAC" width="720">
+  <div align="center"><em>Modal identification performance of SHM vs ACC</em></div>
+</div>
 
 ## Objectives
 
