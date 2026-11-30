@@ -27,7 +27,7 @@ Geodesy and GNSS | Structural Health Monitoring | Geospatial Engineering | Robot
 # Academic & Research Experience
 
 ## UKRI Knowledge Transfer Partnership (KTP) Associate – Intelligent Structural Health Monitoring
-**Loughborough University & Abacus Lighting Ltd | January 2026 – Present | Nottingham, UK**
+**Loughborough University & Abacus Lighting Ltd | January 2026 – Present | Nottingham, United Kingdom**
 
 - Developing an intelligent, IoT-enabled structural health monitoring (SHM) framework for lighting structures and high masts, integrating distributed sensing, GNSS-based time synchronisation, wireless communication and intelligent condition assessment.
 - Designing and implementing low-cost embedded sensing and data acquisition systems using accelerometers and gyroscopes, with 4G connectivity, MQTT communication and cloud/server infrastructure for remote vibration monitoring.
@@ -37,7 +37,8 @@ Geodesy and GNSS | Structural Health Monitoring | Geospatial Engineering | Robot
 ## PhD in Geodesy and Survey Engineering
 **Wuhan University | 2021–2025 | Wuhan, China**
 
-**Joint Doctoral Research:** Loughborough University, School of Architecture, Building and Civil Engineering | 2024 | United Kingdom
+**Joint Doctoral Research:** 
+Loughborough University, School of Architecture, Building and Civil Engineering | 2024 | United Kingdom
 
 **Research Areas:** 
 Geodesy and GNSS | Geospatial Engineering | Structural Health Monitoring | Robotics and Sensor Fusion | Infrastructure Monitoring
