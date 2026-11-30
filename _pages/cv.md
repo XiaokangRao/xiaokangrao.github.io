@@ -21,7 +21,8 @@ Wuhan University, China | 2021–2025
 **Joint PhD Research**  
 School of Architecture, Building and Civil Engineering, Loughborough University, United Kingdom | 2024
 
-**Research Areas:** Geodesy and GNSS | Structural Health Monitoring | Geospatial Engineering | Robotics and Sensor Fusion | Vibration Monitoring | Infrastructure Sensing
+**Research Areas:** 
+Geodesy and GNSS | Structural Health Monitoring | Geospatial Engineering | Robotics and Sensor Fusion | Vibration Monitoring | Infrastructure Sensing
 
 # Academic & Research Experience
 
@@ -36,9 +37,10 @@ School of Architecture, Building and Civil Engineering, Loughborough University,
 ## PhD in Geodesy and Survey Engineering
 **Wuhan University | 2021–2025 | Wuhan, China**
 
-**Joint Doctoral Research Visit:** Loughborough University, School of Architecture, Building and Civil Engineering | 2024 | United Kingdom
+**Joint Doctoral Research:** Loughborough University, School of Architecture, Building and Civil Engineering | 2024 | United Kingdom
 
-**Research Areas:** Geodesy and GNSS | Geospatial Engineering | Structural Health Monitoring | Robotics and Sensor Fusion | Infrastructure Monitoring
+**Research Areas:** 
+Geodesy and GNSS | Geospatial Engineering | Structural Health Monitoring | Robotics and Sensor Fusion | Infrastructure Monitoring
 
 ### 1. GNSS-Based Dynamic Monitoring and Geodetic Signal Processing
 *Advisor: Prof. Shengxiang Huang, Wuhan University*
