@@ -18,7 +18,7 @@ Multidisciplinary Engineer and Researcher with a PhD in Geodesy and Survey Engin
 **PhD in Geodesy and Survey Engineering**  
 Wuhan University, China | 2021–2025
 
-**Joint PhD Research Visit**  
+**Joint PhD Research**  
 School of Architecture, Building and Civil Engineering, Loughborough University, United Kingdom | 2024
 
 **Research Areas:** 
