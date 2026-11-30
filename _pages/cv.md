@@ -37,7 +37,7 @@ Geodesy and GNSS | Structural Health Monitoring | Geospatial Engineering | Robot
 ## PhD in Geodesy and Survey Engineering
 **Wuhan University | 2021–2025 | Wuhan, China**
 
-**Joint Doctoral Research: Loughborough University, School of Architecture, Building and Civil Engineering | 2024 | United Kingdom** 
+**Joint PhD Research: Loughborough University, School of Architecture, Building and Civil Engineering | 2024 | United Kingdom** 
 
 ### 1. GNSS-Based Dynamic Monitoring and Geodetic Signal Processing
 *Advisor: Prof. Shengxiang Huang, Wuhan University*
