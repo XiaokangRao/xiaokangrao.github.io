@@ -1,4 +1,3 @@
-
 ---
 title: "Design and Application of a Smart Blasting Platform for Intelligent Construction Management"
 collection: publications
