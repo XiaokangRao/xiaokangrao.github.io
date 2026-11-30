@@ -32,6 +32,37 @@ The system consists of four major layers:
   <img src="/images/projects/ugv/ugv-vehicle.jpg" alt="ugv-vehicle" width="720">
   <div align="center"><em>ugv-vehicle</em></div>
 </div>
+<div align="center">
+  <img src="/images/projects/ugv/ugv-gnss-trajectory.png" alt="ugv-gnss-trajectory" width="720">
+  <div align="center"><em>ugv-gnss-trajectory</em></div>
+</div>
+<div align="center">
+  <img src="/images/projects/ugv/ugv_mapping.png" alt="ugv_mapping" width="720">
+  <div align="center"><em>ugv_mapping</em></div>
+</div>
+<div align="center">
+  <img src="/images/projects/ugv/ugv-topic.png" alt="ugv-topic" width="720">
+  <div align="center"><em>ugv-topic</em></div>
+</div>
+
+## ROS 2 Topics and Data Architecture
+
+The UGV platform uses ROS 2 to collect and process multi-sensor data for
+robot localisation, navigation, sensor fusion, and environmental perception.
+
+| Category | ROS 2 Topic | Data Description | Purpose |
+|---|---|---|---|
+| Wheel Odometry | `/vel_raw` | Raw vehicle velocity | Vehicle motion measurement |
+| Wheel Odometry | `/odom_raw` | Raw wheel odometry | Wheel-based motion estimation |
+| IMU | `/imu/data_raw` | Raw accelerometer and gyroscope measurements | Inertial sensing and motion estimation |
+| GNSS-RTK | `/rtk/data` | Raw RTK/GNSS data | GNSS observation and positioning data |
+| GNSS-RTK | `/rtk/fix` | RTK position solution | Absolute positioning |
+| GNSS-RTK | `/rtk/status` | RTK positioning status | Fix/Float status monitoring |
+| LiDAR | `/scan` | 2D laser scan measurements | Obstacle detection and environmental perception |
+| Sensor Fusion | `/odometry/filtered` | EKF-fused odometry | Integrated pose and motion estimation |
+| Coordinate Frames | `/tf` | Dynamic coordinate transforms | Real-time transformation between coordinate frames |
+| Coordinate Frames | `/tf_static` | Static coordinate transforms | Fixed sensor and robot frame relationships |
+
 ## UGV Hardware Development
 
 Development and integration of a multi-sensor unmanned ground vehicle platform.
