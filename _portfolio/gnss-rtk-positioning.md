@@ -9,7 +9,7 @@ collection: portfolio
 **Low-Cost Dual-Frequency GNSS | RTK Positioning | Signal Intelligence | Dynamic Monitoring | Multi-Sensor Fusion**
 
 An integrated GNSS engineering and research platform for high-precision positioning, signal processing, dynamic monitoring, and multi-sensor navigation. The system integrates low-cost dual-frequency GNSS hardware, embedded computing, wireless communication, RTK correction services, advanced signal analysis, and sensor fusion for engineering and geospatial applications.
-
+For further research contributions and academic publications, please visit my [Publications](https://xiaokangrao.github.io/publications/) page.
 ## System Architecture
 
 ![GNSS System Architecture](/images/projects/gnss/gnss_architecture.png)
