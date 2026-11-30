@@ -7,6 +7,8 @@ collection: portfolio
 ## Project Overview
 
 Development of an intelligent Structural Health Monitoring (SHM) system for structures, focusing on structural vibration, dynamic behaviour and long-term condition monitoring.
+
+For further research contributions and academic publications, please visit my [Publications](https://xiaokangrao.github.io/publications/) page.
 ![SHM System Architecture](/images/projects/shm/architecture.png)
 
 <div align="center">
