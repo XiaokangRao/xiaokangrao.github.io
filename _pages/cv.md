@@ -140,7 +140,7 @@ Geodesy and GNSS | Geospatial Engineering | Structural Health Monitoring | Robot
 - Research, development and experimental validation
 - Infrastructure monitoring project implementation
 
-Publications
+Selected Publications
 ======
   <ul>{% for post in site.publications reversed %}
     {% include archive-single-cv.html %}
