@@ -33,11 +33,19 @@ The integrated platform provides a unified interface for monitoring assets, sens
 </div>
 <div align="center">
   <img src="/images/projects/platform/imu-monitoring.png" alt="imu-monitoring" width="720">
-  <div align="center"><em>IMU-monitoring</em></div>
+  <div align="center"><em>Geospatial-monitoring</em></div>
 </div>
 <div align="center">
   <img src="/images/projects/platform/imu-analysis.png" alt="imu-analysis" width="720">
-  <div align="center"><em>IMU-analysis</em></div>
+  <div align="center"><em>data-analysis</em></div>
+</div>
+<div align="center">
+  <img src="/images/projects/platform/platform-realtime-monitoring.png" alt="platform-realtime-monitoring" width="720">
+  <div align="center"><em>platform-realtime-monitoring</em></div>
+</div>
+<div align="center">
+  <img src="/images/projects/platform/platform-API.png" alt="platform-API" width="720">
+  <div align="center"><em>platform-API</em></div>
 </div>
 
 ### Platform Architecture
