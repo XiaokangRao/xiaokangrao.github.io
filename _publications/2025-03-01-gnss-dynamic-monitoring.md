@@ -1,4 +1,3 @@
-
 ---
 title: "An Improved GNSS Dynamic Monitoring Performance Evaluation Method"
 collection: publications
