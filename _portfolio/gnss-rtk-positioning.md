@@ -30,6 +30,14 @@ The system integrates GNSS hardware development, wireless communication, real-ti
   <img src="/images/projects/gnss/GNSS-RTK-process.png" alt="GNSS-RTK-process" width="720">
   <div align="center" align="center"><em>GNSS-RTK-process</em></div>
 </div>
+<div align="center">
+  <img src="/images/projects/gnss/gnss-data.png" alt="gnss-data" width="720">
+  <div align="center" align="center"><em>GNSS-RTK original data ( fix=4, fixed resolution)</em></div>
+</div>
+<div align="center">
+  <img src="/images/projects/gnss/gnss-enu.png" alt="gnss-enu" width="720">
+  <div align="center" align="center"><em>GNSS-RTK poisitioning accuracy ( RMS(E)=5.4mm, RMS(N)=7.9mm)</em></div>
+</div>
 ### GNSS Hardware
 
 - High-performance, low-cost dual-frequency GNSS receiver
