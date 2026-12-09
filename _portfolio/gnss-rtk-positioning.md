@@ -38,6 +38,10 @@ The system integrates GNSS hardware development, wireless communication, real-ti
   <img src="/images/projects/gnss/gnss-enu.png" alt="gnss-enu" width="720">
   <div align="center" align="center"><em>GNSS-RTK poisitioning accuracy ( RMS(E)=5.4mm, RMS(N)=7.9mm)</em></div>
 </div>
+<div align="center">
+  <img src="/images/projects/shm/tunnel-deployment.png" alt="tunnel-deployment" width="720">
+  <div align="center" align="center"><em>onsite GNSS vs Vibration recorder monitoring comparison</em></div>
+</div>
 ### GNSS Hardware
 
 - High-performance, low-cost dual-frequency GNSS receiver
