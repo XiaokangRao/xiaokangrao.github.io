@@ -48,6 +48,18 @@ The integrated platform provides a unified interface for monitoring assets, sens
   <img src="/images/projects/platform/platform-API.png" alt="platform-API" width="720">
   <div align="center"><em>platform-API</em></div>
 </div>
+<div align="center">
+  <img src="/images/projects/platform/platform-mountain.png" alt="platform-mountain" width="720">
+  <div align="center"><em>platform-mountain</em></div>
+</div>
+<div align="center">
+  <img src="/images/projects/platform/platform-2d.png" alt="platform-2d" width="720">
+  <div align="center"><em>platform-2d</em></div>
+</div>
+<div align="center">
+  <img src="/images/projects/platform/platform-3d.png" alt="platform-3d" width="720">
+  <div align="center"><em>platform-3d</em></div>
+</div>
 
 ### Platform Architecture
 
