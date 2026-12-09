@@ -35,6 +35,18 @@ For further research contributions and academic publications, please visit my [P
   <img src="/images/projects/shm/SHMvsACC_MAC.png" alt="SHMvsACC_MAC" width="500">
   <div align="center"><em>Modal identification performance of SHM vs ACC</em></div>
 </div>
+<div align="center">
+  <img src="/images/projects/shm/monitor-profile.jpg" alt="monitor-profile" width="720">
+  <div align="center"><em>monitor-profile</em></div>
+</div>
+<div align="center">
+  <img src="/images/projects/shm/gnss-imu.jpg" alt="gnss-imu" width="720">
+  <div align="center"><em>gnss-imu</em></div>
+</div>
+<div align="center">
+  <img src="/images/projects/shm/tunnel-deployment.png" alt="tunnel-deployment" width="720">
+  <div align="center"><em>tunnel-monitoring-deployment</em></div>
+</div>
 
 ## Objectives
 
