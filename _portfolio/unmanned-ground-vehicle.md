@@ -30,6 +30,10 @@ The system consists of four major layers:
   <div align="center"><em>GNSS-RTK-Enhanced UGV</em></div>
 </div>
 <div align="center">
+  <img src="/images/projects/ugv/Robot.jpg" alt="Robot" width="720">
+  <div align="center"><em>NVIDIA Jetson Orin | LiDAR | IMU | Wheel Odometry | Depth Camera | GNSS-RTK</em></div>
+</div>
+<div align="center">
   <img src="/images/projects/ugv/ugv-vehicle.jpg" alt="ugv-vehicle" width="720">
   <div align="center"><em>UGV-vehicle test</em></div>
 </div>
