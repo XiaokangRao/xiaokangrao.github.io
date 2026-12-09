@@ -17,11 +17,11 @@ For further research contributions and academic publications, please visit my [P
 </div>
 <div align="center">
   <img src="/images/projects/shm/shm-prototype.jpg" alt="shm-prototype" width="720">
-  <div align="center"><em>SHM prototype with enclosure</em></div>
+  <div align="center"><em>SHM prototype with enclosure (version2)</em></div>
 </div>
 <div align="center">
   <img src="/images/projects/shm/shm-kit.jpg" alt="shm-kit" width="500">
-  <div align="center"><em>Four SHM kits testing vs Wired accelorometer</em></div>
+  <div align="center"><em>Four SHM kits testing vs Wired accelorometer (version3)</em></div>
 </div>
 <div align="center">
   <img src="/images/projects/shm/SHMvsACC.png" alt="SHMvsACC" width="720">
