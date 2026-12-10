@@ -50,15 +50,15 @@ The integrated platform provides a unified interface for monitoring assets, sens
 </div>
 <div align="center">
   <img src="/images/projects/platform/platform-mountain.png" alt="platform-mountain" width="720">
-  <div align="center"><em>platform-mountain (UAV Oblique Photography modeling)</em></div>
+  <div align="center"><em>platform UAV Oblique Photography modeling</em></div>
 </div>
 <div align="center">
   <img src="/images/projects/platform/platform-2d.png" alt="platform-2d" width="720">
-  <div align="center"><em>platform-2d</em></div>
+  <div align="center"><em>platform-modeling-2D</em></div>
 </div>
 <div align="center">
   <img src="/images/projects/platform/platform-3d.png" alt="platform-3d" width="720">
-  <div align="center"><em>platform-3d</em></div>
+  <div align="center"><em>platform-modeling-3D</em></div>
 </div>
 
 ### Platform Architecture
