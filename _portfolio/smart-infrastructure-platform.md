@@ -34,7 +34,7 @@ The integrated platform provides a unified interface for monitoring assets, sens
 </div>
 <div align="center">
   <img src="/images/projects/platform/imu-monitoring.png" alt="imu-monitoring" width="720">
-  <div align="center"><em>Geospatial-monitoring (UAV Oblique Photography)</em></div>
+  <div align="center"><em>Geospatial-monitoring</em></div>
 </div>
 <div align="center">
   <img src="/images/projects/platform/imu-analysis.png" alt="imu-analysis" width="720">
@@ -50,7 +50,7 @@ The integrated platform provides a unified interface for monitoring assets, sens
 </div>
 <div align="center">
   <img src="/images/projects/platform/platform-mountain.png" alt="platform-mountain" width="720">
-  <div align="center"><em>platform-mountain</em></div>
+  <div align="center"><em>platform-mountain (UAV Oblique Photography modeling)</em></div>
 </div>
 <div align="center">
   <img src="/images/projects/platform/platform-2d.png" alt="platform-2d" width="720">
