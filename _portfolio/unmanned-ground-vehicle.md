@@ -51,7 +51,7 @@ The system consists of four major layers:
 </div>
 <div align="center">
   <img src="/images/projects/ugv/ugv-topic.png" alt="ugv-topic" width="720">
-  <div align="center"><em>UGV-topics</em></div>
+  <div align="center"><em>UGV-ROS2-topics</em></div>
 </div>
 
 ## ROS 2 Topics and Data Architecture
