@@ -51,6 +51,14 @@ For further research contributions and academic publications, please visit my [P
   <img src="/images/projects/shm/tunnel-deployment.png" alt="tunnel-deployment" width="720">
   <div align="center"><em>tunnel-monitoring-deployment</em></div>
 </div>
+<div align="center">
+  <img src="/images/projects/shm/tunnel.jpg" alt="tunnel" width="720">
+  <div align="center"><em>Layout of Tunnel Monitoring Points</em></div>
+</div>
+<div align="center">
+  <img src="/images/projects/shm/blasting recorder.png" alt="blasting recorder" width="720">
+  <div align="center"><em>Deployment of Tunnel Vibration Recorders</em></div>
+</div>
 
 ## Objectives
 
