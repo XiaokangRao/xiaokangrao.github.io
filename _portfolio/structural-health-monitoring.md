@@ -37,7 +37,7 @@ For further research contributions and academic publications, please visit my [P
 </div>
 <div align="center">
   <img src="/images/projects/shm/monitor-profile.jpg" alt="monitor-profile" width="720">
-  <div align="center"><em>onsite monitoring-profile</em></div>
+  <div align="center"><em>Schematic diagram of on-site monitoring</em></div>
 </div>
 <div align="center">
   <img src="/images/projects/shm/gnss-vibration.jpg" alt="gnss-vibration" width="720">
