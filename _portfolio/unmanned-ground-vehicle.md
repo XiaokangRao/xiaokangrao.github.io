@@ -42,6 +42,10 @@ The system consists of four major layers:
   <div align="center"><em>UGV-gnss-trajectory</em></div>
 </div>
 <div align="center">
+  <img src="/images/projects/ugv/GNSS-RTK-trajectory.png" alt="GNSS-RTK-trajectory" width="720">
+  <div align="center"><em>Trajectory of a UGV in a Real-World Environment</em></div>
+</div>
+<div align="center">
   <img src="/images/projects/ugv/ugv_mapping.png" alt="ugv_mapping" width="720">
   <div align="center"><em>UGV-mapping</em></div>
 </div>
